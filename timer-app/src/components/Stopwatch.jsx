@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-function Stopwatch() {
+function StopWatch() {
   /*
     -----------------------------
     STATE
@@ -293,4 +293,4 @@ function Stopwatch() {
   );
 }
 
-export default Stopwatch;
+export default StopWatch;
