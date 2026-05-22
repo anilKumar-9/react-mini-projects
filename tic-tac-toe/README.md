@@ -1,16 +1,117 @@
-# React + Vite
+# Tic Tac Toe Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Tic Tac Toe game built using React.js and Tailwind CSS.
+This project demonstrates core React concepts such as state management, props, component-based architecture, event handling, and immutable state updates.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Two-player gameplay (X vs O)
+- Winner detection logic
+- Draw match detection
+- Reset game functionality
+- Responsive user interface
+- Clean and reusable component structure
+- Tailwind CSS styling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+# Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript (ES6+)
+- Tailwind CSS
+- Vite
+
+---
+
+# Installation and Setup
+
+## 1. Clone the Repository
+
+```bash
+git clone <repo-link>
+```
+
+---
+
+## 2. Navigate to the Project Folder
+
+```bash
+cd tic-tac-toe-react
+```
+
+---
+
+## 3. Install Dependencies
+
+```bash
+npm install
+```
+
+---
+
+## 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+---
+
+# Concepts Used
+
+This project covers important React concepts including:
+
+- Functional Components
+- Props
+- useState Hook
+- Event Handling
+- Conditional Rendering
+- Immutable State Updates
+- Component Reusability
+- Array Manipulation
+
+---
+
+# Learning Outcomes
+
+Through this project, I learned:
+
+- React component architecture
+- State management in React
+- Parent-child component communication
+- Game logic implementation
+- Writing reusable UI components
+- Building responsive interfaces using Tailwind CSS
+
+---
+
+# Future Improvements
+
+- Add move history
+- Add time-travel functionality
+- Add score tracking
+- Add multiplayer support
+- Add animations and sound effects
+- Add dark/light theme toggle
+
+---
+
+# Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+# Author
+
+Anil Kumar
+
+- B.Tech Information Technology
+- Interested in Full Stack Development and Problem Solving
+
+
