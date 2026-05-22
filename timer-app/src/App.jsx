@@ -1,4 +1,4 @@
-import Stopwatch from "./components/StopWatch";
+import Stopwatch from "./components/StopWatch.jsx";
 
 function App() {
   return (
